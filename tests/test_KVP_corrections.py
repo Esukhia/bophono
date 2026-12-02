@@ -278,6 +278,7 @@ def test_specific_cases():
     assert_equal_phonetics("KVP", "བར་ཆད", "barché")
     assert_equal_phonetics("KVP", "བར་དོ", "bardo")
     assert_equal_phonetics("KVP", "གཏིབས", "tib")
+    assert_equal_phonetics("KVP", "བློ་བཟང", "lobzang")
 
 ### Checking that things work as expected in KVP_corrections.csv
 
